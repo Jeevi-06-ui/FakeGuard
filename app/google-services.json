@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824776795117",
+    "project_id": "fakegaurd",
+    "storage_bucket": "fakegaurd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824776795117:android:24e9494cb89510edffbde4",
+        "android_client_info": {
+          "package_name": "com.example.fakeguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAaUxo1OUvapJ5gs1Ze5Q5EhnR0UxABpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

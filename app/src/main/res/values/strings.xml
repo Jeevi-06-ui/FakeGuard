@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ReelGuard AI</string>
+    <string name="accessibility_service_description">ReelGuard AI uses this service to detect when you are watching Reels or Shorts to provide real-time AI detection overlays.</string>
+</resources>
